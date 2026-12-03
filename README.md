@@ -1,14 +1,6 @@
-<div align="center">
-	<br>
-		<img src="smc.svg" width="auto" height="250" alt="">
-	<br>
-	<div>
-		<p>
-			I’m interested in WebDevelopement (PHP, JavaScript, CSS, jQuery, WordPress, MongoDB, node.JS) and Graphic Design
-			<br>
-			I’m currently learning MERN
-			<br>
-			<a class="underline-from-center" href="https://smcstylus.github.io">https://smcstylus.github.io</a>
-		</p>
-	</div>
-</div>
+I’m a multidisciplinary designer and developer based in Romania.
+
+- **Design & branding** — visual identities, UI/UX, packaging, editorial layouts, and color-managed graphics for industrial print.
+- **Web & e-commerce** — custom websites, WordPress themes and plugins, Magento 2 modules, and REST API integrations.
+- **Software, AI & automation** — internal tools, Linux desktop apps, Rust and JavaScript libraries, workflow automation, and AI-powered tools.
+- **Photography & media** — product photography, retouching, color profiling, and automated media processing.
